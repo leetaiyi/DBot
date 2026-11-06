@@ -5,9 +5,21 @@ import discord
 from discord.ext import commands
 from config import *
 import math
+import io
+import struct
+import wave
 from utils import today_string
 from difflib import SequenceMatcher
 import re
+
+QUESTION_HISTORY_LIMIT = 20
+TRACKED_QUESTION_TYPES = {"transpose", "repertoire"}
+
+REP_QUESTION_IDS = [
+    #"96408456294064128", #ctl
+    "484481393632608276", #jamin
+    "702306861654999141" #el
+]
 
 """ 
 def normalize_answer(answer):
@@ -83,11 +95,94 @@ QUESTION_TYPES = [
     "minor_accidental",
     "accidental_major",
     "accidental_minor"],
-    ["mode_accidental",
-    "accidental_mode"],
-    ["transpose"],
+    ["interval_audio"],
+    ["interval_chord_audio"],
+#    ["mode_accidental",
+#    "accidental_mode"],
+#    ["interval_audio", 
+#     "transpose"],
     ["repertoire"]
 ]
+
+INTERVALS = [
+    (1, "minor second"),
+    (2, "major second"),
+    (3, "minor third"),
+    (4, "major third"),
+    (5, "perfect fourth"),
+    (6, "augmented fourth"),
+    (7, "perfect fifth"),
+    (8, "minor sixth"),
+    (9, "major sixth"),
+    (10, "minor seventh"),
+    (11, "major seventh"),
+    (12, "octave")
+]
+
+CHROMATIC_NOTES = ("C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B")
+SAMPLE_RATE = 44100
+LOWER_NOTE_GAIN = 1.5
+
+
+def make_interval_audio(question_data):
+    """Create two ascending notes as a short in-memory WAV file."""
+    start_midi = question_data["start_midi"]
+    end_midi = start_midi + question_data["semitones"]
+    duration = 0.55
+    gap = 0.12
+    amplitude = 11000
+
+    samples = bytearray()
+    for note_index, midi_note in enumerate((start_midi, end_midi)):
+        frequency = 440.0 * (2 ** ((midi_note - 69) / 12))
+        count = int(SAMPLE_RATE * duration)
+        note_gain = LOWER_NOTE_GAIN if note_index == 0 else 1.0
+        for i in range(count):
+            # A brief fade at each end avoids clicks in each synthesized tone.
+            fade = min(1.0, i / 500, (count - i - 1) / 500)
+            value = int(amplitude * note_gain * max(0.0, fade) * math.sin(2 * math.pi * frequency * i / SAMPLE_RATE))
+            samples.extend(struct.pack("<h", value))
+        samples.extend(b"\x00\x00" * int(SAMPLE_RATE * gap))
+
+    audio = io.BytesIO()
+    with wave.open(audio, "wb") as wav_file:
+        wav_file.setnchannels(1)
+        wav_file.setsampwidth(2)
+        wav_file.setframerate(SAMPLE_RATE)
+        wav_file.writeframes(samples)
+    audio.seek(0)
+    return discord.File(audio, filename="quiz_interval.wav")
+
+
+def make_interval_chord_audio(question_data):
+    """Create a short chord from the starting note and its interval."""
+    start_midi = question_data["start_midi"]
+    end_midi = start_midi + question_data["semitones"]
+    duration = 1.1
+    amplitude = 11000
+    frequencies = [
+        440.0 * (2 ** ((midi_note - 69) / 12))
+        for midi_note in (start_midi, end_midi)
+    ]
+    count = int(SAMPLE_RATE * duration)
+    samples = bytearray()
+    for i in range(count):
+        # A brief fade at each end avoids clicks in the synthesized chord.
+        fade = min(1.0, i / 500, (count - i - 1) / 500)
+        lower_note = LOWER_NOTE_GAIN * math.sin(2 * math.pi * frequencies[0] * i / SAMPLE_RATE)
+        upper_note = math.sin(2 * math.pi * frequencies[1] * i / SAMPLE_RATE)
+        chord = (lower_note + upper_note) / len(frequencies)
+        value = int(amplitude * max(0.0, fade) * chord)
+        samples.extend(struct.pack("<h", value))
+
+    audio = io.BytesIO()
+    with wave.open(audio, "wb") as wav_file:
+        wav_file.setnchannels(1)
+        wav_file.setsampwidth(2)
+        wav_file.setframerate(SAMPLE_RATE)
+        wav_file.writeframes(samples)
+    audio.seek(0)
+    return discord.File(audio, filename="quiz_interval_chord.wav")
 
 TRANSPOSE_QUESTIONS = [
     {
@@ -169,9 +264,188 @@ TRANSPOSE_QUESTIONS = [
     {
         "image": "sev20.jpg",
         "answer": "G#min7"
+    },
+    {
+        "image": "sev21.jpg",
+        "answer": "Cbmaj7"
+    },
+    {
+        "image": "sev22.jpg",
+        "answer": "Bmin7"
+    },
+    {
+        "image": "sev23.jpg",
+        "answer": "G#min7"
+    },
+    {
+        "image": "sev24.jpg",
+        "answer": "F#min7"
+    },
+    {
+        "image": "sev25.jpg",
+        "answer": "Adim7"
+    },
+    {
+        "image": "sev26.jpg",
+        "answer": "C7"
+    },
+    {
+        "image": "sev27.jpg",
+        "answer": "Ebmaj7"
+    },
+    {
+        "image": "sev28.jpg",
+        "answer": "G7"
+    },
+    {
+        "image": "sev29.jpg",
+        "answer": "Cmaj7"
+    },
+    {
+        "image": "sev30.jpg",
+        "answer": "Bmin7"
+    },
+    {
+        "image": "sev31.jpg",
+        "answer": ["Emin7","Emin7/B"]
+    },
+    {
+        "image": "sev32.jpg",
+        "answer": ["C#min7","C#min7/G#"]
+    },
+    {
+        "image": "sev33.jpg",
+        "answer": "Dmaj7"
+    },
+    {
+        "image": "sev34.jpg",
+        "answer": "Ebmin7"
+    },
+    {
+        "image": "sev35.jpg",
+        "answer": "A#dim7"
     }
-    
 ]
+
+REPERTOIRE_QUESTIONS = [
+    {
+        "image": "rep1.jpg",
+        "hint": "F14",
+        "answer": "Gerudo Valley"
+    },
+    {
+        "image": "rep2.jpg",
+        "hint": "S26",
+        "answer": "Gilded Runner"
+    },
+    {
+        "image": "rep3.jpg",
+        "hint": "S26",
+        "answer": "Court is Now in Session"
+    },
+    {
+        "image": "rep4.jpg",
+        "hint": "F25",
+        "answer": "Live Gloriously"
+    },
+    {
+        "image": "rep5.jpg",
+        "hint": "S16",
+        "answer": "Dummy!"
+    },
+    {
+        "image": "rep6.jpg",
+        "hint": "F24",
+        "answer": "Diggy Diggy Hole"
+    },
+    {
+        "image": "rep7.jpg",
+        "hint": "F24",
+        "answer": "Arni Village"
+    },
+    {
+        "image": "rep8.jpg",
+        "hint": "F19",
+        "answer": ["Dragonsong", "Tales from the Dragonsong War: Dragonsong"]
+    },
+    {
+        "image": "rep9.jpg",
+        "hint": "S24",
+        "answer": ["Star Wolf", "Venom/Star Wolf", "The Planets: Star Wolf"]
+    },
+    {
+        "image": "rep10.jpg",
+        "hint": "F25",
+        "answer": "Impeded"
+    },
+    {
+        "image": "rep11.jpg",
+        "hint": "F23",
+        "answer": ["Tyrian 2000", "Tyrian 2000: The Mega SoundChair Medley"]
+    },
+    {
+        "image": "rep12.jpg",
+        "hint": "S17",
+        "answer": "Sogno Di Volare"
+    },
+    {
+        "image": "rep13.jpg",
+        "hint": "F17",
+        "answer": "Witchyworld and Mr. Patch"
+    },
+    {
+        "image": "rep14.jpg",
+        "hint": "S24",
+        "answer": "Super Mario Kart Medley"
+    },
+    {
+        "image": "rep15.jpg",
+        "hint": "S25",
+        "answer": ["To Good Friends, and the Future We Make Together",
+                    "Chrono Trigger Symphonic Suite: To Good Friends, and the Future We Make Together"]
+    }
+]
+
+def record_answered_question(user, question_type, question_id):
+    if question_type not in TRACKED_QUESTION_TYPES or not question_id:
+        return
+
+    history = get_question_history(user)
+    user["question_history"] = history
+
+    if question_id in history:
+        history.remove(question_id)
+
+    history.append(question_id)
+    del history[:-QUESTION_HISTORY_LIMIT]
+
+
+def get_question_history(user):
+    """Return valid recent question IDs, initializing old/missing data safely."""
+    history = user.get("question_history", [])
+    if not isinstance(history, list):
+        history = []
+    return [item for item in history if isinstance(item, str)]
+
+
+def choose_question(user, candidates):
+    """
+    candidates: list of dictionaries, each containing a unique 'id'.
+    Returns a question not in the recent history, or None if exhausted.
+    """
+    history = set(get_question_history(user))
+
+    available = [
+        question for question in candidates
+        if question["id"] not in history
+    ]
+
+    # Once every candidate has appeared within the limit, start another cycle.
+    if not available:
+        available = candidates
+
+    return random.choice(available)
+
 
 def get_mode(key, mode_index):
     notes = key[3]
@@ -184,7 +458,7 @@ def get_mode(key, mode_index):
     }
 
 
-def get_question_type(user):
+def get_question_type(user, user_id=None):
     quiz_stats = user.setdefault("quiz_stats", {})
 
     attempts = quiz_stats.setdefault("attempts", 0)
@@ -196,17 +470,31 @@ def get_question_type(user):
     # Unlock mode questions after:
     #   - at least 5 major/minor questions
     #   - at least 80% correct
-    if attempts >= 5:
-        accuracy = correct / attempts
 
-        if attempts >= 20 and accuracy >= 0.90:
+    if user_id in REP_QUESTION_IDS:
+        answered_repertoire = set(get_question_history(user))
+        repertoire_ids = {
+            f"repertoire:{question['image']}"
+            for question in REPERTOIRE_QUESTIONS
+        }
+        if not repertoire_ids.issubset(answered_repertoire):
+            return "repertoire"
+
+    accuracy = correct / attempts if attempts else 0
+    if accuracy == 1 and attempts >= 4:
+        question_types = QUESTION_TYPES[2].copy()
+    elif accuracy == 1 and attempts >= 2:
+        question_types = QUESTION_TYPES[1].copy()
+    elif attempts >= 5:
+
+        if attempts >= 20 and accuracy * math.log(attempts, 20) >= 0.90:
             question_types = QUESTION_TYPES[2].copy()
         elif accuracy * math.log(attempts, 5) >= 0.90:
             question_types = QUESTION_TYPES[1].copy()
 
     return random.choice(question_types)
 
-def generate_question(question_type):
+def generate_question(question_type, user=None):
     """
     Generate a random quiz question.
 
@@ -218,6 +506,7 @@ def generate_question(question_type):
     """
 
     key_index = random.randrange(len(KEYS))
+    user = user if user is not None else {}
     key = KEYS[key_index]
     question_data = {
         "key_index": key_index
@@ -364,8 +653,13 @@ def generate_question(question_type):
     # Transpose questions
     # -------------------------   
     elif question_type in ["transpose"]:
-        question_index = random.randrange(len(TRANSPOSE_QUESTIONS))
-        transpose_question = TRANSPOSE_QUESTIONS[question_index]
+        candidates = [
+            {"id": f"transpose:{q['image']}", "index": i, "question": q}
+            for i, q in enumerate(TRANSPOSE_QUESTIONS)
+        ]
+        selected = choose_question(user, candidates)
+        question_index = selected["index"]
+        transpose_question = selected["question"]
 
         question = "In concert pitch, what chord is this? (See examples for syntax)"
         answer = transpose_question["answer"]
@@ -373,9 +667,54 @@ def generate_question(question_type):
 
         question_data = {
             "type": "transpose",
+            "question_id": selected["id"],
             "index": question_index,
             "attachment": transpose_question["image"]
         }
+
+    # -------------------------
+    # Repertoire questions
+    # -------------------------   
+    elif question_type in ["repertoire"]:
+        candidates = [
+            {"id": f"repertoire:{q['image']}", "index": i, "question": q}
+            for i, q in enumerate(REPERTOIRE_QUESTIONS)
+        ]
+        selected = choose_question(user, candidates)
+        question_index = selected["index"]
+        repertoire_question = selected["question"]
+
+        hint = repertoire_question["hint"]
+        hint_text = hint.strip().strip("|").strip()
+        question = (
+            "What WMGSO piece is this? Include movement name if applicable.\n"
+            f"Hint: ||{hint_text}||"
+        )
+        answer = repertoire_question["answer"]
+        example = "Dummy!, A Suite in Time: Train Rush"
+
+        question_data = {
+            "type": "repertoire",
+            "question_id": selected["id"],
+            "index": question_index,
+            "hint": hint,
+            "attachment": repertoire_question["image"]
+        }
+
+    elif question_type in ("interval_audio", "interval_chord_audio"):
+        start_midi = random.randint(72, 84)  # C5 through C6, one octave higher
+        semitones, answer = random.choice(INTERVALS)
+        start_note = CHROMATIC_NOTES[start_midi % 12]
+        start_octave = start_midi // 12 - 1
+        question = (
+            f"What interval is this?"
+        )
+        example = "major third, minor seventh, perfect fifth"
+        question_data = {
+            "start_midi": start_midi,
+            "semitones": semitones,
+        }
+
 
     else:
         raise ValueError(f"Unknown question type: {question_type}")
@@ -425,28 +764,30 @@ def setup_quiz(bot):
                 )
             )
 
-            # Add image for transpose questions
-            if question_type == "transpose":
-                transpose_question = TRANSPOSE_QUESTIONS[
-                    quiz["question_data"]["index"]
-                ]
-
-                image_path = transpose_question["image"]
+            # Add the question image when one is attached.
+            image_path = quiz.get("question_data", {}).get("attachment")
+            if image_path:
                 image_url = QUIZ_MEDIA_URL + image_path
-
-                print(image_url)
-
                 embed.set_image(url=image_url)
 
-            await ctx.send(embed=embed)
+            question_data = quiz.get("question_data", {})
+            if quiz.get("type") in ("interval_audio", "interval_chord_audio"):
+                make_audio = (
+                    make_interval_chord_audio
+                    if quiz.get("type") == "interval_chord_audio"
+                    else make_interval_audio
+                )
+                await ctx.send(embed=embed, file=make_audio(question_data))
+            else:
+                await ctx.send(embed=embed)
             return
 
         # Determine which type of question the user is eligible for
-        question_type = get_question_type(user)
+        question_type = get_question_type(user, user_id)
 
         # Generate the question
         question, answer, example, question_data = generate_question(
-            question_type
+            question_type, user
         )
 
         # Store the quiz
@@ -471,18 +812,21 @@ def setup_quiz(bot):
             )
         )
 
-        # Add image for transpose questions
-        if question_type == "transpose":
-            transpose_question = TRANSPOSE_QUESTIONS[
-                question_data["index"]
-            ]
-
-            image_path = transpose_question["image"]
+        # Add the question image when one is attached.
+        image_path = question_data.get("attachment")
+        if image_path:
             image_url = QUIZ_MEDIA_URL + image_path
-
             embed.set_image(url=image_url)
 
-        await ctx.send(embed=embed)
+        if question_type in ("interval_audio", "interval_chord_audio"):
+            make_audio = (
+                make_interval_chord_audio
+                if question_type == "interval_chord_audio"
+                else make_interval_audio
+            )
+            await ctx.send(embed=embed, file=make_audio(question_data))
+        else:
+            await ctx.send(embed=embed)
 
 
     @bot.command()
@@ -530,9 +874,15 @@ def setup_quiz(bot):
         # Check answer
         quiz_stats["attempts"] += 1
         quiz["completed"] = True
+        record_answered_question(
+            user,
+            quiz.get("type"),
+            quiz.get("question_data", {}).get("question_id"),
+        )
         if user_answer in correct_answers:
             quiz_stats["correct"] += 1
             user["coins"] = user.get("coins", 0) + 1
+            quiz["result"] = "correct"
 
             update_file(USERS_URL, user_data, user_sha)
 
@@ -543,9 +893,60 @@ def setup_quiz(bot):
             )
 
         else:
+            quiz["result"] = "incorrect"
             update_file(USERS_URL, user_data, user_sha)
+            displayed_answer = (
+                "[redacted]" if quiz.get("type") == "repertoire"
+                else answer_string
+            )
             await ctx.send(
                 f"Incorrect.\n"
-                f"The correct answer was **{answer_string}**."
+                f"The correct answer was **{displayed_answer}**."
             )
+
+    @bot.command()
+    async def correct(ctx, member: discord.Member):
+        """Mark a user's latest incorrect daily quiz as correct and award a coin."""
+        if ctx.author.id not in ADMIN_IDS:
+            await ctx.send("❌ You don't have the red pen")
+            return
+
+        async with github_lock:
+            user_data, user_sha = get_file(USERS_URL)
+            users = user_data.setdefault("users", {})
+            target_id = str(member.id)
+            user = users.get(target_id)
+
+            if user is None:
+                await ctx.send(f"{member.mention} doesn't have an account yet.")
+                return
+
+            quiz = user.get("daily_quiz")
+            if not quiz or not quiz.get("completed"):
+                await ctx.send(f"{member.mention} has no completed quiz to correct.")
+                return
+
+            if quiz.get("result") != "incorrect":
+                await ctx.send(
+                    f"{member.mention}'s latest quiz isn't recorded as incorrect "
+                    "or has already been corrected."
+                )
+                return
+
+            quiz["result"] = "correct"
+            quiz["corrected_by"] = str(ctx.author.id)
+            record_answered_question(
+                user,
+                quiz.get("type"),
+                quiz.get("question_data", {}).get("question_id"),
+            )
+            quiz_stats = user.setdefault("quiz_stats", {})
+            quiz_stats["correct"] = quiz_stats.get("correct", 0) + 1
+            user["coins"] = user.get("coins", 0) + 1
+            update_file(USERS_URL, user_data, user_sha)
+
+        await ctx.send(
+            f"Marked {member.mention}'s latest quiz attempt correct and awarded "
+            f"1 WMGpeSO. They now have {user['coins']}."
+        )
 
