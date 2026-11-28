@@ -1500,7 +1500,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 19,
+      "coins": 18,
       "inventory": {
         "Zelda": 2,
         "LaCat: Hypnosis": 2,
@@ -1526,7 +1526,7 @@
         "Rose": 1,
         "Ivan": 3,
         "Sawyer": 1,
-        "Kitchen Cat": 4,
+        "Kitchen Cat": 5,
         "Cerberus": 1,
         "Noodle": 2,
         "Capt Ben": 1,
@@ -1573,7 +1573,7 @@
         "Sake+Ebi": 1
       },
       "last_daily": "2026-11-28",
-      "pity": 2,
+      "pity": 3,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
