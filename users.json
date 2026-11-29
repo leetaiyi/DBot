@@ -1528,7 +1528,7 @@
         "Ivan": 3,
         "Sawyer": 1,
         "Kitchen Cat": 5,
-        "Cerberus": 1,
+        "Cerberus": 2,
         "Noodle": 2,
         "Capt Ben": 1,
         "A Wild Artemis": 1,
@@ -1573,8 +1573,8 @@
         "Spooky likes any lap": 1,
         "Sake+Ebi": 1
       },
-      "last_daily": "2026-11-28",
-      "pity": 3,
+      "last_daily": "2026-11-29",
+      "pity": 4,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
