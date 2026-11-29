@@ -1758,7 +1758,7 @@
       ]
     },
     "418107361786331138": {
-      "coins": 0,
+      "coins": 1,
       "inventory": {
         "?? Ben": 2,
         "HONK!!": 1,
@@ -1891,11 +1891,12 @@
           "quality": "minor",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 41,
-        "correct": 33
+        "attempts": 42,
+        "correct": 34
       },
       "impatience": 1
     },
