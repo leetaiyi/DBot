@@ -715,7 +715,7 @@
       }
     },
     "400744536239898625": {
-      "coins": 15,
+      "coins": 16,
       "inventory": {
         "Sad Jamin": 1,
         "Bynx": 4,
@@ -848,11 +848,12 @@
           "start_midi": 59,
           "semitones": 10
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 52,
-        "correct": 37
+        "attempts": 53,
+        "correct": 38
       },
       "impatience": 1
     },
