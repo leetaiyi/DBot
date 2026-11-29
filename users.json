@@ -1877,22 +1877,21 @@
         "The LuxenBieles": 1
       },
       "daily_quiz": {
-        "date": "2026-11-14",
+        "date": "2026-11-29",
         "type": "triads",
-        "question": "Listen to this triad. The bottom note is **D**. What are the other two notes, in ascending order?",
-        "answer": "F# A#",
+        "question": "Listen to this triad. The bottom note is **F#**. What are the other two notes, in ascending order?",
+        "answer": "A C#",
         "example": "!answer E G [separate notes with a space]",
         "question_data": {
           "midi_notes": [
-            62,
             66,
-            70
+            69,
+            73
           ],
-          "quality": "augmented",
+          "quality": "minor",
           "inversion": 0
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 41,
