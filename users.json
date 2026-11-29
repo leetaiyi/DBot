@@ -801,7 +801,7 @@
         "LARGE Moogle": 1,
         "Guardian Sphinx": 5,
         "Bella & Erin": 2,
-        "Rascal": 2,
+        "Rascal": 3,
         "Gustave": 1,
         "Spooky on a Spooky Skeleton": 2,
         "YinYorang": 1,
@@ -827,8 +827,8 @@
         "Leia hates dry food": 1,
         " Benjamin (hidden)": 1
       },
-      "last_daily": "2026-11-26",
-      "pity": 0,
+      "last_daily": "2026-11-29",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
