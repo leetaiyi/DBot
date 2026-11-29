@@ -2427,7 +2427,7 @@
       ]
     },
     "247912247496540160": {
-      "coins": 23,
+      "coins": 24,
       "inventory": {
         "Artemis Dee": 4,
         "Kazoo David": 3,
@@ -2544,11 +2544,12 @@
           "quality": "diminished",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 35,
-        "correct": 31
+        "attempts": 36,
+        "correct": 32
       }
     },
     "743276168316190795": {
