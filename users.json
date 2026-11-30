@@ -1506,7 +1506,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 20,
+      "coins": 19,
       "inventory": {
         "Zelda": 2,
         "LaCat: Hypnosis": 2,
@@ -1521,7 +1521,7 @@
         "Ellie as Moonmoon": 3,
         "Amadeus2": 2,
         "Maru Merak Miss Ma'am Morden": 3,
-        "YO!": 3,
+        "YO!": 4,
         "LaCat: Wassup": 4,
         "Tomyris": 2,
         "Ebi": 2,
@@ -1580,7 +1580,7 @@
         "Belly Flash": 1
       },
       "last_daily": "2026-11-30",
-      "pity": 0,
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
