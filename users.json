@@ -1124,7 +1124,7 @@
         "Bellies": 1
       },
       "daily_quiz": {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "type": "interval_chord_audio",
         "question": "What interval is this?",
         "answer": [
@@ -1136,8 +1136,7 @@
           "start_midi": 67,
           "semitones": 2
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 114,
