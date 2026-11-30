@@ -3053,7 +3053,7 @@
         "Awkward Teenage Nova": 1,
         "He Looks Like He Needs A Newspaper": 1
       },
-      "coins": 19,
+      "coins": 20,
       "last_daily": "2026-11-30",
       "pity": 4,
       "blessed": false,
@@ -3071,11 +3071,12 @@
           "start_midi": 79,
           "semitones": 6
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 62,
-        "correct": 40
+        "attempts": 63,
+        "correct": 41
       },
       "achievement_claims": {
         "The B's": 1,
