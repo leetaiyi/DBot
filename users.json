@@ -1507,7 +1507,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 19,
+      "coins": 18,
       "inventory": {
         "Zelda": 2,
         "LaCat: Hypnosis": 2,
@@ -1552,7 +1552,7 @@
         "Rainbow Hairless": 1,
         "Gustave Dodge": 1,
         "Moogle": 1,
-        "Ellie": 1,
+        "Ellie": 2,
         "Live Gloriously!": 1,
         "GengArtemis": 1,
         "Artemis Dee": 1,
@@ -1581,7 +1581,7 @@
         "Belly Flash": 1
       },
       "last_daily": "2026-11-30",
-      "pity": 1,
+      "pity": 2,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
