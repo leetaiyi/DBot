@@ -1737,22 +1737,21 @@
         "Forever Vacuuming": 1
       },
       "daily_quiz": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "type": "triads",
-        "question": "Listen to this triad. The bottom note is **D#**. What are the other two notes, in ascending order?",
-        "answer": "F# A#",
+        "question": "Listen to this triad. The bottom note is **B**. What are the other two notes, in ascending order?",
+        "answer": "D# F#",
         "example": "!answer E G [separate notes with a space]",
         "question_data": {
           "midi_notes": [
-            63,
-            66,
-            70
+            71,
+            75,
+            78
           ],
-          "quality": "minor",
+          "quality": "major",
           "inversion": 0
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 96,
