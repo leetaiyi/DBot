@@ -1969,14 +1969,14 @@
         "Guardian Sphinx": 1,
         "Food Confusion": 1,
         "Pet the Batta": 1,
-        "Kitchen Cat": 1,
+        "Kitchen Cat": 2,
         "Cutter Rascal Cuddle": 1,
         "Achelois": 1,
         "Where's My Churu": 1,
         "Cerberus": 1
       },
-      "last_daily": "2026-11-29",
-      "pity": 1,
+      "last_daily": "2026-12-01",
+      "pity": 2,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
