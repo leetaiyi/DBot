@@ -1180,7 +1180,7 @@
       "pulls": 0,
       "blessed": false,
       "quiz_stats": {
-        "attempts": 21,
+        "attempts": 22,
         "correct": 16
       },
       "daily_quiz": {
@@ -1193,7 +1193,8 @@
           "start_midi": 63,
           "semitones": 10
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       }
     },
     "234795442221744130": {
