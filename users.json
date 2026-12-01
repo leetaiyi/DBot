@@ -563,7 +563,7 @@
         "Are You Dragon Tales?": 1,
         "Barely Legal John": 2,
         "?? Ben": 1,
-        "Mizu": 1,
+        "Mizu": 2,
         "Aisling Belly": 3,
         "Moogle": 2,
         "Leia hates dry food": 1,
@@ -594,8 +594,8 @@
         "Contemplating Existence": 1,
         "Guardian Sphinx": 1
       },
-      "last_daily": "2026-11-30",
-      "pity": 0,
+      "last_daily": "2026-12-01",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
