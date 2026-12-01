@@ -1631,7 +1631,7 @@
       ]
     },
     "954136279296118885": {
-      "coins": 86,
+      "coins": 87,
       "inventory": {
         "Bynx": 7,
         "LaCat: Wassup": 4,
@@ -1751,11 +1751,12 @@
           "quality": "major",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 96,
-        "correct": 80
+        "attempts": 97,
+        "correct": 81
       },
       "question_history": [
         "transpose:sev16.jpg",
