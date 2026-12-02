@@ -1184,17 +1184,16 @@
         "correct": 16
       },
       "daily_quiz": {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "type": "interval_audio",
         "question": "What interval is this?",
-        "answer": "minor seventh",
+        "answer": "minor third",
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 63,
-          "semitones": 10
+          "start_midi": 76,
+          "semitones": 3
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       }
     },
     "234795442221744130": {
