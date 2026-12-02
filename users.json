@@ -106,7 +106,7 @@
         "Keyboard Carbon": 3,
         "Capt Ben": 3,
         "IDDOG": 3,
-        "Gabbro": 3,
+        "Gabbro": 4,
         "Sake": 4,
         "Barely Legal John": 1,
         "Maru Merak Miss Ma'am Morden": 6,
@@ -191,8 +191,8 @@
         "Lying ~~in~~ on the Mediterranean": 1
       },
       "coins": 0,
-      "last_daily": "2026-12-01",
-      "pity": 1,
+      "last_daily": "2026-12-02",
+      "pity": 2,
       "blessed": false,
       "achievement_claims": {
         "The LuxenBieles": 1
