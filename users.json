@@ -1502,7 +1502,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 20,
+      "coins": 19,
       "inventory": {
         "Zelda": 2,
         "LaCat: Hypnosis": 2,
@@ -1533,7 +1533,7 @@
         "Noodle": 2,
         "Capt Ben": 1,
         "A Wild Artemis": 1,
-        "Noodle plays Pok\u00e9mon": 1,
+        "Noodle plays Pok\u00e9mon": 2,
         "Loki Loodelally": 2,
         "Guardian Sphinx": 1,
         "Bigger litterbox pls": 1,
@@ -1576,7 +1576,7 @@
         "Belly Flash": 1
       },
       "last_daily": "2026-12-02",
-      "pity": 3,
+      "pity": 4,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
