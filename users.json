@@ -2459,7 +2459,7 @@
         "Keyboard Carbon": 1,
         "Maleficent": 4,
         "Kitchen Cat": 3,
-        "Oreo": 3,
+        "Oreo": 4,
         "LaCat: Wassup": 2,
         "Batta": 2,
         "IDDOG": 1,
@@ -2522,8 +2522,8 @@
         "Food Confusion": 1,
         "Ellie": 1
       },
-      "last_daily": "2026-12-01",
-      "pity": 0,
+      "last_daily": "2026-12-02",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
