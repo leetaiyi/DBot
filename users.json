@@ -3060,21 +3060,16 @@
       "pity": 4,
       "blessed": false,
       "daily_quiz": {
-        "date": "2026-11-30",
-        "type": "interval_audio",
+        "date": "2026-12-02",
+        "type": "interval_chord_audio",
         "question": "What interval is this?",
-        "answer": [
-          "augmented fourth",
-          "diminished fifth",
-          "tritone"
-        ],
+        "answer": "octave",
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 79,
-          "semitones": 6
+          "start_midi": 65,
+          "semitones": 12
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 63,
