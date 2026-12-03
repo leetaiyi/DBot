@@ -2962,7 +2962,22 @@
       "last_daily": "2026-10-22",
       "pity": 0,
       "pulls": 0,
-      "blessed": false
+      "blessed": false,
+      "quiz_stats": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "daily_quiz": {
+        "date": "2026-12-03",
+        "type": "accidental_minor",
+        "question": "What minor key has 5 flats?",
+        "answer": "Bb",
+        "example": "!answer Ab or !answer c#",
+        "question_data": {
+          "key_index": 5
+        },
+        "completed": false
+      }
     },
     "135485256147927042": {
       "inventory": {
