@@ -2964,7 +2964,7 @@
       "pulls": 0,
       "blessed": false,
       "quiz_stats": {
-        "attempts": 0,
+        "attempts": 1,
         "correct": 0
       },
       "daily_quiz": {
@@ -2976,7 +2976,8 @@
         "question_data": {
           "key_index": 5
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       }
     },
     "135485256147927042": {
