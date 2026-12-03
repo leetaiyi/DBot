@@ -3071,10 +3071,11 @@
           "start_midi": 56,
           "semitones": 11
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 64,
+        "attempts": 65,
         "correct": 42
       },
       "achievement_claims": {
