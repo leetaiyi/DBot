@@ -1507,7 +1507,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 20,
+      "coins": 19,
       "inventory": {
         "Zelda": 2,
         "LaCat: Hypnosis": 2,
@@ -1553,7 +1553,7 @@
         "Gustave Dodge": 1,
         "Moogle": 1,
         "Ellie": 2,
-        "Live Gloriously!": 1,
+        "Live Gloriously!": 2,
         "GengArtemis": 1,
         "Artemis Dee": 1,
         "LARGE Moogle": 2,
@@ -1582,7 +1582,7 @@
         "Percy": 1
       },
       "last_daily": "2026-12-04",
-      "pity": 0,
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
