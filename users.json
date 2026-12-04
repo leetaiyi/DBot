@@ -1507,7 +1507,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 19,
+      "coins": 18,
       "inventory": {
         "Zelda": 2,
         "LaCat: Hypnosis": 2,
@@ -1579,10 +1579,11 @@
         "Spooky likes any lap": 1,
         "Sake+Ebi": 1,
         "Belly Flash": 1,
-        "Percy": 1
+        "Percy": 1,
+        "Gustave": 1
       },
       "last_daily": "2026-12-04",
-      "pity": 1,
+      "pity": 0,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
