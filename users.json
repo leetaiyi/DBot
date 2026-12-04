@@ -3048,7 +3048,7 @@
         "John and Albino water monitor lizard": 1,
         "Camouflaged": 1,
         "Percy": 2,
-        "Bynx": 2,
+        "Bynx": 3,
         "Leia hates dry food": 2,
         "Ellie": 1,
         "Sake": 2,
@@ -3078,8 +3078,8 @@
         "Begging Betty Waggles": 1
       },
       "coins": 22,
-      "last_daily": "2026-12-02",
-      "pity": 0,
+      "last_daily": "2026-12-04",
+      "pity": 1,
       "blessed": false,
       "daily_quiz": {
         "date": "2026-12-04",
