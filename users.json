@@ -3073,7 +3073,7 @@
         "He Looks Like He Needs A Newspaper": 1,
         "Begging Betty Waggles": 1
       },
-      "coins": 21,
+      "coins": 22,
       "last_daily": "2026-12-02",
       "pity": 0,
       "blessed": false,
@@ -3091,11 +3091,12 @@
           "semitones": 1
         },
         "completed": true,
-        "result": "incorrect"
+        "result": "correct",
+        "corrected_by": "96408456294064128"
       },
       "quiz_stats": {
         "attempts": 66,
-        "correct": 42
+        "correct": 43
       },
       "achievement_claims": {
         "The B's": 1,
