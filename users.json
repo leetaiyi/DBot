@@ -2407,22 +2407,21 @@
         "Bellies": 1
       },
       "daily_quiz": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "type": "triads",
-        "question": "Listen to this triad. The bottom note is **B**. What are the other two notes, in ascending order?",
-        "answer": "D F#",
+        "question": "Listen to this triad. The bottom note is **G**. What are the other two notes, in ascending order?",
+        "answer": "A# C#",
         "example": "!answer E G [separate notes with a space]",
         "question_data": {
           "midi_notes": [
-            71,
-            74,
-            78
+            67,
+            70,
+            73
           ],
-          "quality": "minor",
+          "quality": "diminished",
           "inversion": 0
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 51,
