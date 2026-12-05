@@ -2002,10 +2002,11 @@
           "quality": "augmented",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 57,
+        "attempts": 58,
         "correct": 49
       },
       "question_history": [
