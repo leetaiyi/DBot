@@ -631,7 +631,7 @@
       "pulls": 0
     },
     "1091788251775369256": {
-      "coins": 7,
+      "coins": 8,
       "inventory": {
         "Zelda": 4,
         "Ben": 3,
@@ -709,11 +709,12 @@
           "start_midi": 79,
           "semitones": 1
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 13,
-        "correct": 9
+        "attempts": 14,
+        "correct": 10
       }
     },
     "400744536239898625": {
