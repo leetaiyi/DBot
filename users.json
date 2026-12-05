@@ -992,7 +992,7 @@
       "impatience": 1
     },
     "292070419341639681": {
-      "coins": 0,
+      "coins": 1,
       "inventory": {
         "Bynx": 4,
         "Sad Jamin": 3,
@@ -1138,11 +1138,12 @@
           "start_midi": 62,
           "semitones": 5
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 119,
-        "correct": 76
+        "attempts": 120,
+        "correct": 77
       },
       "question_history": [
         "transpose:sev13.jpg",
