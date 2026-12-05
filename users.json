@@ -2370,7 +2370,7 @@
         "Bella & Erin": 1,
         "Moogle": 2,
         "Gustave": 2,
-        "Pet the Batta": 4,
+        "Pet the Batta": 5,
         "Guardian Sphinx": 2,
         "Spooky on a Spooky Skeleton": 1,
         "Spooky likes any lap": 1,
@@ -2399,8 +2399,8 @@
         "We're really in it now. - Horatio": 1,
         "Husky, Elkhound, German Shepherd": 1
       },
-      "last_daily": "2026-12-04",
-      "pity": 0,
+      "last_daily": "2026-12-05",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
