@@ -1160,7 +1160,7 @@
         "LaCat: Wassup": 1,
         "Amanda": 1,
         "Willow": 2,
-        "Gabbro": 1,
+        "Gabbro": 2,
         "Oreo": 1,
         "John and Albino water monitor lizard": 1,
         "Cerberus": 1,
@@ -1178,8 +1178,8 @@
         "Moogle": 1,
         "Mal-letstation": 1
       },
-      "last_daily": "2026-12-01",
-      "pity": 1,
+      "last_daily": "2026-12-05",
+      "pity": 2,
       "pulls": 0,
       "blessed": false,
       "quiz_stats": {
