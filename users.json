@@ -1155,7 +1155,7 @@
       ]
     },
     "201094207857754112": {
-      "coins": 19,
+      "coins": 20,
       "inventory": {
         "LaCat: Wassup": 1,
         "Amanda": 1,
@@ -1183,8 +1183,8 @@
       "pulls": 0,
       "blessed": false,
       "quiz_stats": {
-        "attempts": 25,
-        "correct": 19
+        "attempts": 26,
+        "correct": 20
       },
       "daily_quiz": {
         "date": "2026-12-05",
@@ -1196,7 +1196,8 @@
           "start_midi": 61,
           "semitones": 12
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       }
     },
     "234795442221744130": {
