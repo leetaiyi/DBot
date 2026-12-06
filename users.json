@@ -1913,7 +1913,7 @@
     "370310581716254723": {
       "coins": 12,
       "inventory": {
-        "Bynx": 4,
+        "Bynx": 5,
         "Ben": 2,
         "LaCat: Hypnosis": 1,
         "Amanda": 1,
@@ -1984,8 +1984,8 @@
         "Cerberus": 1,
         "Batta": 1
       },
-      "last_daily": "2026-12-05",
-      "pity": 1,
+      "last_daily": "2026-12-06",
+      "pity": 2,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
