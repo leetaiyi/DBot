@@ -1188,17 +1188,16 @@
         "correct": 20
       },
       "daily_quiz": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "type": "interval_audio",
         "question": "What interval is this?",
-        "answer": "octave",
+        "answer": "major seventh",
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 61,
-          "semitones": 12
+          "start_midi": 66,
+          "semitones": 11
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       }
     },
     "234795442221744130": {
