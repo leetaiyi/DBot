@@ -2982,16 +2982,15 @@
         "correct": 1
       },
       "daily_quiz": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "type": "minor_accidental",
-        "question": "How many sharps does E minor have?",
-        "answer": "1",
+        "question": "How many flats does F minor have?",
+        "answer": "4",
         "example": "!answer 4",
         "question_data": {
-          "key_index": 8
+          "key_index": 4
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       }
     },
     "135485256147927042": {
