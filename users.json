@@ -1510,7 +1510,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 18,
+      "coins": 19,
       "inventory": {
         "Zelda": 2,
         "LaCat: Hypnosis": 2,
@@ -1604,11 +1604,12 @@
           "quality": "major",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 64,
-        "correct": 60
+        "attempts": 65,
+        "correct": 61
       },
       "impatience": 1,
       "question_history": [
