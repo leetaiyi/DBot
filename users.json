@@ -49,17 +49,22 @@
         "Catbus Family": 1
       },
       "daily_quiz": {
-        "date": "2026-12-04",
-        "type": "interval_chord_audio",
-        "question": "What interval is this?",
-        "answer": "minor seventh",
-        "example": "major third, minor seventh, perfect fifth",
+        "date": "2026-12-07",
+        "type": "seventh_chords",
+        "question": "Listen to this seventh chord. The bottom note is **C#**. What are the other three notes, in ascending order?",
+        "answer": "E G# C",
+        "example": "!answer E G Bb [separate notes with spaces]",
         "question_data": {
-          "start_midi": 60,
-          "semitones": 10
+          "midi_notes": [
+            61,
+            64,
+            68,
+            72
+          ],
+          "quality": "minor-major seventh",
+          "inversion": 0
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 50,
