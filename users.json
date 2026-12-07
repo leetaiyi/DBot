@@ -2967,7 +2967,7 @@
       }
     },
     "181899217919279104": {
-      "coins": 5,
+      "coins": 6,
       "inventory": {
         "Loki Loodelally": 1,
         "Artemis Dee": 1,
@@ -2978,8 +2978,8 @@
       "pulls": 0,
       "blessed": false,
       "quiz_stats": {
-        "attempts": 2,
-        "correct": 1
+        "attempts": 3,
+        "correct": 2
       },
       "daily_quiz": {
         "date": "2026-12-07",
@@ -2990,7 +2990,8 @@
         "question_data": {
           "key_index": 4
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       }
     },
     "135485256147927042": {
