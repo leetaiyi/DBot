@@ -2443,7 +2443,7 @@
       ]
     },
     "247912247496540160": {
-      "coins": 28,
+      "coins": 27,
       "inventory": {
         "Artemis Dee": 4,
         "Kazoo David": 3,
@@ -2471,7 +2471,7 @@
         "Howl": 5,
         "Masabone": 3,
         "Keyboard Carbon": 1,
-        "Maleficent": 4,
+        "Maleficent": 5,
         "Kitchen Cat": 3,
         "Oreo": 5,
         "LaCat: Wassup": 2,
@@ -2538,7 +2538,7 @@
         "Furiosa blesses you with wealth": 1
       },
       "last_daily": "2026-12-07",
-      "pity": 2,
+      "pity": 3,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
