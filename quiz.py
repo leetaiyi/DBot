@@ -98,6 +98,7 @@ QUESTION_TYPES = [
     ["interval_audio"],
     ["interval_chord_audio"],
     ["triads"],
+    ["seventh_chords"],
 #    ["mode_accidental",
 #    "accidental_mode"],
 #    ["interval_audio", 
@@ -195,20 +196,38 @@ def make_interval_chord_audio(question_data):
 
 
 def make_triad_audio(question_data):
-    """Create a three-note triad chord as an in-memory WAV file."""
+    """Arpeggiate chord notes, then sustain them together in a WAV file."""
     midi_notes = question_data["midi_notes"]
     frequencies = [440.0 * (2 ** ((note - 69) / 12)) for note in midi_notes]
-    duration = 1.3
+    note_gains = (
+        [TRIAD_BOTTOM_NOTE_GAIN, TRIAD_MIDDLE_NOTE_GAIN]
+        + [1.0] * (len(frequencies) - 2)
+    )
+    note_spacing = 0.2
+    hold_duration = 0.8
+    duration = note_spacing * (len(frequencies) - 1) + hold_duration
     count = int(SAMPLE_RATE * duration)
+    note_starts = [
+        int(SAMPLE_RATE * note_spacing * index)
+        for index in range(len(frequencies))
+    ]
+    fade_samples = 500
     samples = bytearray()
     for i in range(count):
-        fade = min(1.0, i / 500, (count - i - 1) / 500)
-        chord = (
-            TRIAD_BOTTOM_NOTE_GAIN * triangle_wave(frequencies[0], i)
-            + TRIAD_MIDDLE_NOTE_GAIN * triangle_wave(frequencies[1], i)
-            + triangle_wave(frequencies[2], i)
-        ) / len(frequencies)
-        value = int(11000 * max(0.0, fade) * chord)
+        chord_sample = 0.0
+        for note_start, gain, frequency in zip(
+            note_starts, note_gains, frequencies
+        ):
+            if i < note_start:
+                continue
+            fade_in = min(1.0, (i - note_start) / fade_samples)
+            fade_out = min(1.0, (count - i - 1) / fade_samples)
+            envelope = max(0.0, min(fade_in, fade_out))
+            chord_sample += gain * envelope * triangle_wave(
+                frequency, i - note_start
+            )
+        chord_sample /= len(frequencies)
+        value = int(11000 * chord_sample)
         samples.extend(struct.pack("<h", value))
 
     audio = io.BytesIO()
@@ -222,9 +241,12 @@ def make_triad_audio(question_data):
 
 
 def normalize_triad_answer(response):
-    """Return two note pitch classes in answer order, or None if malformed."""
+    """Return note pitch classes in answer order, or None if malformed."""
     note_pattern = r"[A-Ga-g][#b]?(?:-?\d+)?"
-    if not re.fullmatch(rf"\s*{note_pattern}(?:[\s,]+{note_pattern})\s*", response):
+    if not re.fullmatch(
+        rf"\s*{note_pattern}(?:[\s,]+{note_pattern}){{1,2}}\s*",
+        response,
+    ):
         return None
 
     notes = re.findall(note_pattern, response)
@@ -557,14 +579,18 @@ def get_question_type(user, user_id=None):
             return "repertoire"
 
     accuracy = correct / attempts if attempts else 0
-    if accuracy == 1 and attempts >= 6:
+    if accuracy == 1 and attempts >= 8:
+        question_types = QUESTION_TYPES[4].copy()
+    elif accuracy == 1 and attempts >= 6:
         question_types = QUESTION_TYPES[3].copy()
     elif accuracy == 1 and attempts >= 4:
         question_types = QUESTION_TYPES[2].copy()
     elif accuracy == 1 and attempts >= 2:
         question_types = QUESTION_TYPES[1].copy()
     elif attempts >= 5:
-        if attempts >= 30 and accuracy >= 0.80:
+        if attempts >= 30 and accuracy >= 0.85:
+            question_types = QUESTION_TYPES[4].copy()
+        elif attempts >= 25 and accuracy >= 0.80:
             question_types = QUESTION_TYPES[3].copy()
         elif attempts >= 20 and accuracy * math.log(attempts, 20) >= 0.90:
             question_types = QUESTION_TYPES[2].copy()
@@ -814,6 +840,42 @@ def generate_question(question_type, user=None):
             "inversion": inversion,
         }
 
+    elif question_type == "seventh_chords":
+        seventh_qualities = {
+            "dominant seventh": (0, 4, 7, 10),
+            "major seventh": (0, 4, 7, 11),
+            "minor seventh": (0, 3, 7, 10),
+            "minor-major seventh": (0, 3, 7, 11),
+            "diminished seventh": (0, 3, 6, 9),
+        }
+        root_midi = random.randint(60, 71)  # C4 through B4
+        quality = random.choice(tuple(seventh_qualities))
+        chord_tones = [
+            root_midi + offset for offset in seventh_qualities[quality]
+        ]
+        inversion = random.randrange(4) if quality in (
+            "dominant seventh",
+            "major seventh",
+            "minor seventh",
+        ) else 0
+        voiced_notes = chord_tones[inversion:] + [
+            note + 12 for note in chord_tones[:inversion]
+        ]
+
+        note_names = [CHROMATIC_NOTES[note % 12] for note in voiced_notes]
+        bottom_name = note_names[0]
+        question = (
+            "Listen to this seventh chord. The bottom note is "
+            f"**{bottom_name}**. What are the other three notes, in ascending order?"
+        )
+        answer = " ".join(note_names[1:])
+        example = "!answer E G Bb [separate notes with spaces]"
+        question_data = {
+            "midi_notes": voiced_notes,
+            "quality": quality,
+            "inversion": inversion,
+        }
+
     elif question_type in ("interval_audio", "interval_chord_audio"):
         start_midi = random.randint(55, 79)  # G3 through G5
         semitones, answer = random.choice(INTERVALS)
@@ -884,7 +946,7 @@ def setup_quiz(bot):
                 embed.set_image(url=image_url)
 
             question_data = quiz.get("question_data", {})
-            if quiz.get("type") == "triads":
+            if quiz.get("type") in ("triads", "seventh_chords"):
                 await ctx.send(embed=embed, file=make_triad_audio(question_data))
             elif quiz.get("type") in ("interval_audio", "interval_chord_audio"):
                 make_audio = (
@@ -933,7 +995,7 @@ def setup_quiz(bot):
             image_url = QUIZ_MEDIA_URL + image_path
             embed.set_image(url=image_url)
 
-        if question_type == "triads":
+        if question_type in ("triads", "seventh_chords"):
             await ctx.send(embed=embed, file=make_triad_audio(question_data))
         elif question_type in ("interval_audio", "interval_chord_audio"):
             make_audio = (
@@ -987,7 +1049,7 @@ def setup_quiz(bot):
             answer_string = correct_answer
 
         user_answer = response.strip().lower()
-        if quiz.get("type") == "triads":
+        if quiz.get("type") in ("triads", "seventh_chords"):
             is_correct = normalize_triad_answer(response) == normalize_triad_answer(correct_answer)
         else:
             is_correct = user_answer in correct_answers
