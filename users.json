@@ -49,22 +49,16 @@
         "Catbus Family": 1
       },
       "daily_quiz": {
-        "date": "2026-11-09",
-        "type": "triads",
-        "question": "Listen to this triad. The bottom note is **G#4**. What are the other two notes, in ascending order?",
-        "answer": "C# E",
-        "example": "!answer E G [separate notes with a space]",
+        "date": "2026-12-07",
+        "type": "interval_chord_audio",
+        "question": "What interval is this?",
+        "answer": "minor seventh",
+        "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "midi_notes": [
-            68,
-            73,
-            76
-          ],
-          "quality": "minor",
-          "inversion": 2
+          "start_midi": 60,
+          "semitones": 10
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 38,
