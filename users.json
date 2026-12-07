@@ -41,7 +41,7 @@
         "Objection!": 1,
         "Metal Gear Rascal": 1
       },
-      "coins": 977,
+      "coins": 978,
       "last_daily": "2026-10-01",
       "pity": 0,
       "blessed": false,
@@ -64,11 +64,12 @@
           "quality": "minor-major seventh",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 50,
-        "correct": 50
+        "attempts": 51,
+        "correct": 51
       },
       "question_history": [
         "transpose:sev16.jpg",
