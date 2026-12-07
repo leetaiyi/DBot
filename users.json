@@ -1915,7 +1915,7 @@
       "impatience": 1
     },
     "370310581716254723": {
-      "coins": 13,
+      "coins": 14,
       "inventory": {
         "Bynx": 5,
         "Ben": 2,
@@ -2008,11 +2008,12 @@
           "quality": "augmented",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 59,
-        "correct": 50
+        "attempts": 60,
+        "correct": 51
       },
       "question_history": [
         "transpose:sev24.jpg",
