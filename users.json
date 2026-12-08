@@ -2416,22 +2416,22 @@
         "Bellies": 1
       },
       "daily_quiz": {
-        "date": "2026-12-04",
-        "type": "triads",
-        "question": "Listen to this triad. The bottom note is **G**. What are the other two notes, in ascending order?",
-        "answer": "A# C#",
-        "example": "!answer E G [separate notes with a space]",
+        "date": "2026-12-08",
+        "type": "seventh_chords",
+        "question": "Listen to this seventh chord. The bottom note is **E**. What are the other three notes, in ascending order?",
+        "answer": "G# B D#",
+        "example": "!answer E G Bb [separate notes with spaces]",
         "question_data": {
           "midi_notes": [
-            67,
-            70,
-            73
+            64,
+            68,
+            71,
+            75
           ],
-          "quality": "diminished",
+          "quality": "major seventh",
           "inversion": 0
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 52,
