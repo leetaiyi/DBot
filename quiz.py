@@ -122,7 +122,9 @@ INTERVALS = [
 ]
 
 CHROMATIC_NOTES = ("C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B")
+CHORD_ROOT_NAMES = ("C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B")
 NOTE_NATURAL_PITCH_CLASSES = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+NOTE_LETTERS = tuple(NOTE_NATURAL_PITCH_CLASSES)
 SAMPLE_RATE = 44100
 LOWER_NOTE_GAIN = 1.5
 TRIAD_BOTTOM_NOTE_GAIN = 2.0
@@ -261,6 +263,32 @@ def normalize_triad_answer(response):
             pitch_class -= 1
         pitch_classes.append(pitch_class % 12)
     return tuple(pitch_classes)
+
+
+def spell_chord(root_name, intervals):
+    """Spell stacked thirds from a root and semitone offsets (including octave)."""
+    root_letter = root_name[0]
+    root_accidental = root_name[1:]
+    root_pitch = (
+        NOTE_NATURAL_PITCH_CLASSES[root_letter]
+        + (1 if root_accidental == "#" else -1 if root_accidental == "b" else 0)
+    ) % 12
+    root_index = NOTE_LETTERS.index(root_letter)
+    spelled = []
+
+    for degree, interval in enumerate(intervals):
+        letter = NOTE_LETTERS[(root_index + degree * 2) % len(NOTE_LETTERS)]
+        natural_pitch = NOTE_NATURAL_PITCH_CLASSES[letter]
+        target_pitch = (root_pitch + interval) % 12
+        accidental = (target_pitch - natural_pitch) % 12
+        if accidental > 6:
+            accidental -= 12
+        accidental_text = { -2: "bb", -1: "b", 0: "", 1: "#", 2: "##" }.get(accidental)
+        if accidental_text is None:
+            raise ValueError(f"Cannot spell chord tone {letter} at interval {interval}")
+        spelled.append(letter + accidental_text)
+
+    return spelled
 
 TRANSPOSE_QUESTIONS = [
     {
@@ -853,6 +881,8 @@ def generate_question(question_type, user=None):
         chord_tones = [
             root_midi + offset for offset in seventh_qualities[quality]
         ]
+        root_name = CHORD_ROOT_NAMES[root_midi % 12]
+        spelled_tones = spell_chord(root_name, seventh_qualities[quality])
         inversion = random.randrange(4) if quality in (
             "dominant seventh",
             "major seventh",
@@ -862,7 +892,7 @@ def generate_question(question_type, user=None):
             note + 12 for note in chord_tones[:inversion]
         ]
 
-        note_names = [CHROMATIC_NOTES[note % 12] for note in voiced_notes]
+        note_names = spelled_tones[inversion:] + spelled_tones[:inversion]
         bottom_name = note_names[0]
         question = (
             "Listen to this seventh chord. The bottom note is "
