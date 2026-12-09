@@ -2003,10 +2003,11 @@
           "quality": "dominant seventh",
           "inversion": 3
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 60,
+        "attempts": 61,
         "correct": 51
       },
       "question_history": [
