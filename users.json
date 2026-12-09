@@ -2546,22 +2546,22 @@
         "Nova The Goon": 1
       },
       "daily_quiz": {
-        "date": "2026-12-07",
-        "type": "triads",
-        "question": "Listen to this triad. The bottom note is **D#**. What are the other two notes, in ascending order?",
-        "answer": "F# A#",
-        "example": "!answer E G [separate notes with a space]",
+        "date": "2026-12-09",
+        "type": "seventh_chords",
+        "question": "Listen to this seventh chord. The bottom note is **B**. What are the other three notes, in ascending order?",
+        "answer": "C E G",
+        "example": "!answer E G Bb [separate notes with spaces]",
         "question_data": {
           "midi_notes": [
-            63,
-            66,
-            70
+            71,
+            72,
+            76,
+            79
           ],
-          "quality": "minor",
-          "inversion": 0
+          "quality": "major seventh",
+          "inversion": 3
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 40,
