@@ -3089,21 +3089,16 @@
       "pity": 1,
       "blessed": false,
       "daily_quiz": {
-        "date": "2026-12-04",
+        "date": "2026-12-09",
         "type": "interval_chord_audio",
         "question": "What interval is this?",
-        "answer": [
-          "minor second",
-          "half step"
-        ],
+        "answer": "minor seventh",
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 56,
-          "semitones": 1
+          "start_midi": 74,
+          "semitones": 10
         },
-        "completed": true,
-        "result": "correct",
-        "corrected_by": "96408456294064128"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 66,
