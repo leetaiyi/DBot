@@ -3111,10 +3111,11 @@
           "start_midi": 68,
           "semitones": 7
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 66,
+        "attempts": 67,
         "correct": 43
       },
       "achievement_claims": {
