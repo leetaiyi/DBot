@@ -1188,17 +1188,21 @@
         "correct": 24
       },
       "daily_quiz": {
-        "date": "2026-12-09",
-        "type": "interval_audio",
-        "question": "What interval is this?",
-        "answer": "octave",
-        "example": "major third, minor seventh, perfect fifth",
+        "date": "2026-12-10",
+        "type": "triads",
+        "question": "Listen to this triad. The bottom note is **E**. What are the other two notes, in ascending order?",
+        "answer": "G# B",
+        "example": "!answer E G [separate notes with a space]",
         "question_data": {
-          "start_midi": 77,
-          "semitones": 12
+          "midi_notes": [
+            64,
+            68,
+            71
+          ],
+          "quality": "major",
+          "inversion": 0
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       }
     },
     "234795442221744130": {
