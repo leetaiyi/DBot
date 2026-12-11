@@ -700,17 +700,19 @@
         "The LuxenBieles": 1
       },
       "daily_quiz": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "type": "interval_audio",
         "question": "What interval is this?",
-        "answer": "major sixth",
+        "answer": [
+          "major second",
+          "whole step"
+        ],
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 75,
-          "semitones": 9
+          "start_midi": 56,
+          "semitones": 2
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 18,
