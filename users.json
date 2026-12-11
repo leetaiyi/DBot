@@ -1197,22 +1197,21 @@
         "correct": 25
       },
       "daily_quiz": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "type": "triads",
-        "question": "Listen to this triad. The bottom note is **E**. What are the other two notes, in ascending order?",
-        "answer": "G# B",
+        "question": "Listen to this triad. The bottom note is **D#**. What are the other two notes, in ascending order?",
+        "answer": "G A#",
         "example": "!answer E G [separate notes with a space]",
         "question_data": {
           "midi_notes": [
-            64,
-            68,
-            71
+            63,
+            67,
+            70
           ],
           "quality": "major",
           "inversion": 0
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       }
     },
     "234795442221744130": {
