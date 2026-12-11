@@ -993,7 +993,7 @@
       "impatience": 1
     },
     "292070419341639681": {
-      "coins": 1,
+      "coins": 0,
       "inventory": {
         "Bynx": 4,
         "Sad Jamin": 3,
@@ -1018,7 +1018,7 @@
         "Kazoo David": 5,
         "David": 7,
         "Sadge Ryuu": 3,
-        "Amadeus": 6,
+        "Amadeus": 7,
         "Bilbo Bee": 4,
         "Nova Fangly": 3,
         "Sawyer": 6,
@@ -1119,7 +1119,7 @@
         "Aisling's Squeaky Mouse": 1
       },
       "last_daily": "2026-12-11",
-      "pity": 1,
+      "pity": 2,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
