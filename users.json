@@ -1182,10 +1182,11 @@
         "IDDOG": 2,
         "Zelda": 1,
         "Moogle": 1,
-        "Mal-letstation": 1
+        "Mal-letstation": 1,
+        "Ellie as Moonmoon": 1
       },
-      "last_daily": "2026-12-08",
-      "pity": 3,
+      "last_daily": "2026-12-12",
+      "pity": 0,
       "pulls": 0,
       "blessed": false,
       "quiz_stats": {
