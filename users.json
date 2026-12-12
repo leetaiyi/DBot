@@ -1189,7 +1189,7 @@
       "pulls": 0,
       "blessed": false,
       "quiz_stats": {
-        "attempts": 32,
+        "attempts": 33,
         "correct": 26
       },
       "daily_quiz": {
@@ -1207,7 +1207,8 @@
           "quality": "minor",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       }
     },
     "234795442221744130": {
