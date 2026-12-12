@@ -946,7 +946,7 @@
         "C-C-C-Combo Breaker!": 1,
         "Camouflaged": 1,
         "Moogle": 1,
-        "Ellie": 2,
+        "Ellie": 3,
         "Rainbow Hairless": 1,
         "Mal-letstation": 3,
         "LARGE Moogle": 2,
@@ -972,8 +972,8 @@
         "Awkward Teenage Nova": 1,
         "Cutter Rascal Cuddle": 1
       },
-      "last_daily": "2026-12-11",
-      "pity": 0,
+      "last_daily": "2026-12-12",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
