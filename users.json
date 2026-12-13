@@ -122,7 +122,7 @@
         "Sawyer": 4,
         "Morpheus": 5,
         "Howl": 3,
-        "Nova Fangly": 2,
+        "Nova Fangly": 3,
         "Bilbo Bee": 1,
         "Kazoo David": 2,
         "Objection!": 3,
@@ -194,8 +194,8 @@
         "Cutter": 2
       },
       "coins": 0,
-      "last_daily": "2026-12-12",
-      "pity": 2,
+      "last_daily": "2026-12-13",
+      "pity": 3,
       "blessed": false,
       "achievement_claims": {
         "The LuxenBieles": 1
