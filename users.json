@@ -710,10 +710,11 @@
           "start_midi": 56,
           "semitones": 4
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 19,
+        "attempts": 20,
         "correct": 15
       }
     },
