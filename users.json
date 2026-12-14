@@ -1699,7 +1699,7 @@
         "YO!": 1,
         "Achelois": 2,
         "Listening to Rehearsal Recordings": 2,
-        "Noodle plays Pok\u00e9mon": 1,
+        "Noodle plays Pok\u00e9mon": 2,
         "Flash": 3,
         "Coconut!": 1,
         "Sake+Ebi": 1,
@@ -1740,8 +1740,8 @@
         "Spooky likes any lap": 1,
         "Contemplative Jamin": 1
       },
-      "last_daily": "2026-12-12",
-      "pity": 0,
+      "last_daily": "2026-12-14",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
