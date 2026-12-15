@@ -2509,7 +2509,7 @@
         "Coconut!": 2,
         "A Wild Artemis": 2,
         "Betty": 3,
-        "Sake+Ebi": 1,
+        "Sake+Ebi": 2,
         "Ellie as Moonmoon": 3,
         "Noodle": 3,
         "Willow Snuggle": 2,
@@ -2552,8 +2552,8 @@
         "Furiosa blesses you with wealth": 1,
         "LaCat: Hypnosis": 1
       },
-      "last_daily": "2026-12-11",
-      "pity": 0,
+      "last_daily": "2026-12-15",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
