@@ -2432,23 +2432,22 @@
         "Bellies": 1
       },
       "daily_quiz": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "type": "seventh_chords",
-        "question": "Listen to this seventh chord. The bottom note is **Eb**. What are the other three notes, in ascending order?",
-        "answer": "G Ab C",
+        "question": "Listen to this seventh chord. The bottom note is **C**. What are the other three notes, in ascending order?",
+        "answer": "Eb F Ab",
         "example": "!answer E G Bb [separate notes with spaces]",
         "question_data": {
           "midi_notes": [
+            72,
             75,
-            79,
-            80,
-            84
+            77,
+            80
           ],
-          "quality": "major seventh",
+          "quality": "minor seventh",
           "inversion": 2
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 58,
