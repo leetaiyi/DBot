@@ -3035,7 +3035,7 @@
         "Sawyer": 6,
         "YO!": 3,
         "A Wild Artemis": 5,
-        "Willow Snuggle": 1,
+        "Willow Snuggle": 2,
         "Benjamin (bandana)": 5,
         "Maru Merak Miss Ma'am Morden": 4,
         "Flash": 5,
@@ -3106,8 +3106,8 @@
         "Begging Betty Waggles": 1
       },
       "coins": 22,
-      "last_daily": "2026-12-04",
-      "pity": 1,
+      "last_daily": "2026-12-15",
+      "pity": 2,
       "blessed": false,
       "daily_quiz": {
         "date": "2026-12-10",
