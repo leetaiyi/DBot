@@ -1309,7 +1309,7 @@
         "Furiosa blesses you with wealth": 1,
         "Are You Dragon Tales?": 1,
         "Noodle": 2,
-        "Achelois": 2,
+        "Achelois": 3,
         "Percy": 1,
         "Kitchen Cat": 2,
         "Santa Murphy": 4,
@@ -1336,8 +1336,8 @@
         "YO!": 1,
         "Bratty Ryuu": 1
       },
-      "last_daily": "2026-12-09",
-      "pity": 3,
+      "last_daily": "2026-12-15",
+      "pity": 4,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
