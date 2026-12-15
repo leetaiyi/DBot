@@ -2006,23 +2006,21 @@
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
-        "date": "2026-12-09",
-        "type": "seventh_chords",
-        "question": "Listen to this seventh chord. The bottom note is **G#**. What are the other three notes, in ascending order?",
-        "answer": "A# D F",
-        "example": "!answer E G Bb [separate notes with spaces]",
+        "date": "2026-12-15",
+        "type": "triads",
+        "question": "Listen to this triad. The bottom note is **G#**. What are the other two notes, in ascending order?",
+        "answer": "C E",
+        "example": "!answer E G [separate notes with a space]",
         "question_data": {
           "midi_notes": [
-            80,
-            82,
-            86,
-            89
+            68,
+            72,
+            76
           ],
-          "quality": "dominant seventh",
-          "inversion": 3
+          "quality": "augmented",
+          "inversion": 0
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 61,
