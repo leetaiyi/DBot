@@ -2459,7 +2459,7 @@
       ]
     },
     "247912247496540160": {
-      "coins": 28,
+      "coins": 27,
       "inventory": {
         "Artemis Dee": 4,
         "Kazoo David": 3,
@@ -2501,7 +2501,7 @@
         "Sake": 2,
         "Carbon": 4,
         "Bella": 1,
-        "Willow": 2,
+        "Willow": 3,
         "Nova Fangly": 1,
         "Cerberus": 2,
         "Leia (apples)": 3,
@@ -2555,7 +2555,7 @@
         "LaCat: Hypnosis": 1
       },
       "last_daily": "2026-12-15",
-      "pity": 1,
+      "pity": 2,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
