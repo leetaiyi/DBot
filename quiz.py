@@ -244,7 +244,7 @@ def make_triad_audio(question_data):
 
 def normalize_triad_answer(response):
     """Return note pitch classes in answer order, or None if malformed."""
-    note_pattern = r"[A-Ga-g][#b]?(?:-?\d+)?"
+    note_pattern = r"[A-Ga-g](?:[#b]{1,2}|\*)?(?:-?\d+)?"
     if not re.fullmatch(
         rf"\s*{note_pattern}(?:[\s,]+{note_pattern}){{1,2}}\s*",
         response,
@@ -255,12 +255,9 @@ def normalize_triad_answer(response):
     pitch_classes = []
     for note in notes:
         letter = note[0].upper()
-        accidental = note[1] if len(note) > 1 and note[1] in "#b" else ""
+        accidental = note[1:].rstrip("0123456789")
         pitch_class = NOTE_NATURAL_PITCH_CLASSES[letter]
-        if accidental == "#":
-            pitch_class += 1
-        elif accidental == "b":
-            pitch_class -= 1
+        pitch_class += accidental.count("#") - accidental.count("b") + 2 * accidental.count("*")
         pitch_classes.append(pitch_class % 12)
     return tuple(pitch_classes)
 
@@ -283,7 +280,7 @@ def spell_chord(root_name, intervals):
         accidental = (target_pitch - natural_pitch) % 12
         if accidental > 6:
             accidental -= 12
-        accidental_text = { -2: "bb", -1: "b", 0: "", 1: "#", 2: "##" }.get(accidental)
+        accidental_text = { -2: "bb", -1: "b", 0: "", 1: "#", 2: "*" }.get(accidental)
         if accidental_text is None:
             raise ValueError(f"Cannot spell chord tone {letter} at interval {interval}")
         spelled.append(letter + accidental_text)
