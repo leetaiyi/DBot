@@ -2010,22 +2010,21 @@
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "type": "triads",
-        "question": "Listen to this triad. The bottom note is **G**. What are the other two notes, in ascending order?",
-        "answer": "B D#",
+        "question": "Listen to this triad. The bottom note is **A**. What are the other two notes, in ascending order?",
+        "answer": "C# E",
         "example": "!answer E G [separate notes with a space]",
         "question_data": {
           "midi_notes": [
-            67,
-            71,
-            75
+            69,
+            73,
+            76
           ],
-          "quality": "augmented",
+          "quality": "major",
           "inversion": 0
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 64,
