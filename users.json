@@ -1140,20 +1140,16 @@
         "Bellies": 1
       },
       "daily_quiz": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "type": "interval_chord_audio",
         "question": "What interval is this?",
-        "answer": [
-          "minor second",
-          "half step"
-        ],
+        "answer": "perfect fifth",
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 63,
-          "semitones": 1
+          "start_midi": 55,
+          "semitones": 7
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 132,
