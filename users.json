@@ -656,7 +656,7 @@
         "Capt Ben": 1,
         "Objection!": 2,
         "Betty": 1,
-        "LaCat: Hypnosis": 2,
+        "LaCat: Hypnosis": 3,
         "Sawyer": 4,
         "Percy": 1,
         "Sake+Ebi": 1,
@@ -695,8 +695,8 @@
         "Nananananananana": 1,
         "David": 1
       },
-      "last_daily": "2026-11-24",
-      "pity": 1,
+      "last_daily": "2026-12-19",
+      "pity": 2,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
