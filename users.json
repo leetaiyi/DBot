@@ -3111,7 +3111,7 @@
         "Guardian Sphinx": 1,
         "Pet the Batta": 1,
         "Aisling Fishy Cave": 3,
-        "Mizu": 1,
+        "Mizu": 2,
         "Nananananananana": 1,
         "Are You Dragon Tales?": 1,
         "Baby brother bother": 1,
@@ -3121,8 +3121,8 @@
         "Begging Betty Waggles": 1
       },
       "coins": 22,
-      "last_daily": "2026-12-15",
-      "pity": 2,
+      "last_daily": "2026-12-20",
+      "pity": 3,
       "blessed": false,
       "daily_quiz": {
         "date": "2026-12-10",
