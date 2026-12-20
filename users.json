@@ -1003,7 +1003,7 @@
       "impatience": 1
     },
     "292070419341639681": {
-      "coins": 1,
+      "coins": 0,
       "inventory": {
         "Bynx": 4,
         "Sad Jamin": 3,
@@ -1012,7 +1012,7 @@
         "Ollidammara": 8,
         "Betty": 7,
         "John and Albino water monitor lizard": 6,
-        "A Wild Artemis": 5,
+        "A Wild Artemis": 6,
         "Mishka": 6,
         "Percy": 3,
         "LaCat: Hypnosis": 6,
@@ -1131,7 +1131,7 @@
         "He Looks Like He Needs A Newspaper": 1
       },
       "last_daily": "2026-12-20",
-      "pity": 2,
+      "pity": 3,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
