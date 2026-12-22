@@ -2004,7 +2004,7 @@
         "Guardian Sphinx": 2,
         "Food Confusion": 1,
         "Pet the Batta": 1,
-        "Kitchen Cat": 2,
+        "Kitchen Cat": 3,
         "Cutter Rascal Cuddle": 1,
         "Achelois": 1,
         "Where's My Churu": 1,
@@ -2013,8 +2013,8 @@
         "Aisling Fishy Cave": 1,
         " Benjamin (hidden)": 1
       },
-      "last_daily": "2026-12-20",
-      "pity": 0,
+      "last_daily": "2026-12-22",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
