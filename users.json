@@ -1878,7 +1878,7 @@
         "Camouflaged": 1,
         "Contemplating Existence": 2,
         "Metal Gear Rascal": 2,
-        "Ellie": 2,
+        "Ellie": 3,
         "Leia hates dry food": 1,
         "Husky, Elkhound, German Shepherd": 2,
         "Crepuscule with Angie": 2,
@@ -1898,8 +1898,8 @@
         "Gustave Dodge": 1,
         "Aisling Belly": 1
       },
-      "last_daily": "2026-12-20",
-      "pity": 3,
+      "last_daily": "2026-12-22",
+      "pity": 4,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
