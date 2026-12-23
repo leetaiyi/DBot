@@ -3140,10 +3140,11 @@
           "start_midi": 57,
           "semitones": 5
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 68,
+        "attempts": 69,
         "correct": 43
       },
       "achievement_claims": {
