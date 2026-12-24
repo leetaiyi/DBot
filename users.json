@@ -2020,23 +2020,22 @@
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "type": "seventh_chords",
         "question": "Listen to this seventh chord. The bottom note is **A**. What are the other three notes, in ascending order?",
-        "answer": "C# E G",
+        "answer": "C Eb Gb",
         "example": "!answer E G Bb [separate notes with spaces]",
         "question_data": {
           "midi_notes": [
             69,
-            73,
-            76,
-            79
+            72,
+            75,
+            78
           ],
-          "quality": "dominant seventh",
+          "quality": "diminished seventh",
           "inversion": 0
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 70,
