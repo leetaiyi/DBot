@@ -1156,10 +1156,11 @@
           "start_midi": 74,
           "semitones": 11
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 138,
+        "attempts": 139,
         "correct": 81
       },
       "question_history": [
