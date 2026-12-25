@@ -1814,7 +1814,7 @@
         "Bynx": 5,
         "Morpheus": 3,
         "Amadeus": 2,
-        "Rose": 8,
+        "Rose": 9,
         "Artemis Dee": 2,
         "Sake": 6,
         "Flash": 5,
@@ -1910,8 +1910,8 @@
         "Aisling Belly": 1,
         "Gustave": 1
       },
-      "last_daily": "2026-12-23",
-      "pity": 0,
+      "last_daily": "2026-12-25",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
