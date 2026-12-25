@@ -1149,17 +1149,20 @@
         "Bellies": 1
       },
       "daily_quiz": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "type": "interval_chord_audio",
         "question": "What interval is this?",
-        "answer": "major seventh",
+        "answer": [
+          "augmented fourth",
+          "diminished fifth",
+          "tritone"
+        ],
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 74,
-          "semitones": 11
+          "start_midi": 71,
+          "semitones": 6
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 139,
