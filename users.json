@@ -1532,7 +1532,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 23,
+      "coins": 22,
       "inventory": {
         "Zelda": 3,
         "LaCat: Hypnosis": 2,
@@ -1598,7 +1598,7 @@
         "Masabone": 1,
         "We're really in it now. - Horatio": 2,
         "Flash": 2,
-        "Mizu": 2,
+        "Mizu": 3,
         "Leia (apples)": 1,
         "Aisling Fishy Cave": 1,
         "Spooky likes any lap": 1,
@@ -1609,7 +1609,7 @@
         "Pet the Batta": 1
       },
       "last_daily": "2026-12-26",
-      "pity": 3,
+      "pity": 4,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
