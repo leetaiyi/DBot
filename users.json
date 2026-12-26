@@ -2584,24 +2584,22 @@
         "Nova The Goon": 1
       },
       "daily_quiz": {
-        "date": "2026-12-16",
+        "date": "2026-12-26",
         "type": "seventh_chords",
-        "question": "Listen to this seventh chord. The bottom note is **Bb**. What are the other three notes, in ascending order?",
-        "answer": "Db Fb Abb",
+        "question": "Listen to this seventh chord. The bottom note is **E**. What are the other three notes, in ascending order?",
+        "answer": "G# A C#",
         "example": "!answer E G Bb [separate notes with spaces]",
         "question_data": {
           "midi_notes": [
-            70,
-            73,
             76,
-            79
+            80,
+            81,
+            85
           ],
-          "quality": "diminished seventh",
-          "inversion": 0
+          "quality": "major seventh",
+          "inversion": 2
         },
-        "completed": true,
-        "result": "correct",
-        "corrected_by": "96408456294064128"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 43,
