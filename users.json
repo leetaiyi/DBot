@@ -1101,7 +1101,7 @@
         "Spooky likes any lap": 1,
         "Ellie": 2,
         "Pet the Batta": 2,
-        "Cutter": 2,
+        "Cutter": 3,
         "Rascal": 3,
         "Mal-letstation": 2,
         "Ben & Leia tart runneth over": 1,
@@ -1136,8 +1136,8 @@
         "Begging Betty Waggles": 1,
         "Lying ~~in~~ on the Mediterranean": 1
       },
-      "last_daily": "2026-12-25",
-      "pity": 0,
+      "last_daily": "2026-12-26",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
