@@ -1532,7 +1532,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 24,
+      "coins": 23,
       "inventory": {
         "Zelda": 3,
         "LaCat: Hypnosis": 2,
@@ -1550,7 +1550,7 @@
         "YO!": 5,
         "LaCat: Wassup": 4,
         "Tomyris": 2,
-        "Ebi": 2,
+        "Ebi": 3,
         "Keyboard Carbon": 2,
         "Sad Jamin": 1,
         "Maleficent": 2,
@@ -1609,7 +1609,7 @@
         "Pet the Batta": 1
       },
       "last_daily": "2026-12-26",
-      "pity": 2,
+      "pity": 3,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
