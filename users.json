@@ -706,22 +706,16 @@
         "The LuxenBieles": 1
       },
       "daily_quiz": {
-        "date": "2026-12-24",
-        "type": "triads",
-        "question": "Listen to this triad. The bottom note is **G#**. What are the other two notes, in ascending order?",
-        "answer": "B D#",
-        "example": "!answer E G [separate notes with a space]",
+        "date": "2026-12-27",
+        "type": "interval_audio",
+        "question": "What interval is this?",
+        "answer": "perfect fifth",
+        "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "midi_notes": [
-            68,
-            71,
-            75
-          ],
-          "quality": "minor",
-          "inversion": 0
+          "start_midi": 74,
+          "semitones": 7
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 27,
