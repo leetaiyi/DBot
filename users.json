@@ -1150,17 +1150,16 @@
         "Bellies": 1
       },
       "daily_quiz": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "type": "interval_chord_audio",
         "question": "What interval is this?",
-        "answer": "minor third",
+        "answer": "major sixth",
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 77,
-          "semitones": 3
+          "start_midi": 72,
+          "semitones": 9
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 141,
