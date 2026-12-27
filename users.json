@@ -2022,17 +2022,17 @@
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
-        "date": "2026-12-24",
+        "date": "2026-12-27",
         "type": "seventh_chords",
-        "question": "Listen to this seventh chord. The bottom note is **A**. What are the other three notes, in ascending order?",
-        "answer": "C Eb Gb",
+        "question": "Listen to this seventh chord. The bottom note is **B**. What are the other three notes, in ascending order?",
+        "answer": "D F Ab",
         "example": "!answer E G Bb [separate notes with spaces]",
         "question_data": {
           "midi_notes": [
-            69,
-            72,
-            75,
-            78
+            71,
+            74,
+            77,
+            80
           ],
           "quality": "diminished seventh",
           "inversion": 0
