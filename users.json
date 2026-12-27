@@ -593,7 +593,7 @@
         "Gustave": 1,
         "Husky, Elkhound, German Shepherd": 3,
         " Benjamin (hidden)": 1,
-        "Camouflaged": 1,
+        "Camouflaged": 2,
         "Food Confusion": 1,
         "\u0250\u0287\u0287\u0250q": 1,
         "Spooky on a Spooky Skeleton": 1,
@@ -604,8 +604,8 @@
         "Squishy Cheeks": 1,
         "Where's My Churu": 1
       },
-      "last_daily": "2026-12-26",
-      "pity": 3,
+      "last_daily": "2026-12-27",
+      "pity": 4,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
