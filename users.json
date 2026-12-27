@@ -2478,14 +2478,14 @@
       ]
     },
     "247912247496540160": {
-      "coins": 30,
+      "coins": 29,
       "inventory": {
         "Artemis Dee": 4,
         "Kazoo David": 3,
         "Objection!": 3,
         "Belly Flash": 1,
         "Gabbro": 3,
-        "Tomyris": 1,
+        "Tomyris": 2,
         "Zelda": 6,
         "Rose": 3,
         "Willow Belly": 1,
@@ -2575,7 +2575,7 @@
         "Bella & Erin": 1
       },
       "last_daily": "2026-12-27",
-      "pity": 2,
+      "pity": 3,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
