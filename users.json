@@ -848,17 +848,16 @@
         "Willow the Sand Guardian": 1
       },
       "daily_quiz": {
-        "date": "2026-12-25",
+        "date": "2026-12-27",
         "type": "interval_chord_audio",
         "question": "What interval is this?",
-        "answer": "major sixth",
+        "answer": "minor third",
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 70,
-          "semitones": 9
+          "start_midi": 72,
+          "semitones": 3
         },
-        "completed": true,
-        "result": "incorrect"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 55,
