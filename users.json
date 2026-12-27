@@ -857,10 +857,11 @@
           "start_midi": 72,
           "semitones": 3
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 55,
+        "attempts": 56,
         "correct": 39
       },
       "impatience": 1
