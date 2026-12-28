@@ -1319,7 +1319,7 @@
         "Are You Dragon Tales?": 1,
         "Noodle": 2,
         "Achelois": 3,
-        "Percy": 1,
+        "Percy": 2,
         "Kitchen Cat": 2,
         "Santa Murphy": 4,
         "Noodle plays Pok\u00e9mon": 1,
@@ -1346,8 +1346,8 @@
         "Bratty Ryuu": 1,
         "Crepuscule with Angie": 1
       },
-      "last_daily": "2026-12-24",
-      "pity": 0,
+      "last_daily": "2026-12-28",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
