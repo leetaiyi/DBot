@@ -3127,7 +3127,7 @@
         "Spooky on a Spooky Skeleton": 1,
         "Rainbow Hairless": 1
       },
-      "coins": 22,
+      "coins": 23,
       "last_daily": "2026-12-28",
       "pity": 2,
       "blessed": false,
@@ -3141,11 +3141,12 @@
           "start_midi": 73,
           "semitones": 8
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 69,
-        "correct": 43
+        "attempts": 70,
+        "correct": 44
       },
       "achievement_claims": {
         "The B's": 1,
