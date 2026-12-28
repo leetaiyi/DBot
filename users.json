@@ -2033,10 +2033,11 @@
           "quality": "minor-major seventh",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 71,
+        "attempts": 72,
         "correct": 61
       },
       "question_history": [
