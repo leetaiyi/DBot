@@ -2323,7 +2323,7 @@
       }
     },
     "543627458583199764": {
-      "coins": 31,
+      "coins": 30,
       "inventory": {
         "Maleficent": 4,
         "Capt Ben": 6,
@@ -2441,10 +2441,11 @@
         "Cutter??": 1,
         "Contemplating Existence": 1,
         "Mizu": 1,
-        "Real Life Gacha Victory": 1
+        "Real Life Gacha Victory": 1,
+        "Contemplative Jamin": 1
       },
       "last_daily": "2026-12-29",
-      "pity": 4,
+      "pity": 0,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
