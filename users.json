@@ -2471,10 +2471,11 @@
           "quality": "dominant seventh",
           "inversion": 2
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 63,
+        "attempts": 64,
         "correct": 56
       },
       "question_history": [
