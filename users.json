@@ -1008,7 +1008,7 @@
       "impatience": 1
     },
     "292070419341639681": {
-      "coins": 1,
+      "coins": 0,
       "inventory": {
         "Bynx": 4,
         "Sad Jamin": 3,
@@ -1034,7 +1034,7 @@
         "David": 7,
         "Sadge Ryuu": 4,
         "Amadeus": 7,
-        "Bilbo Bee": 4,
+        "Bilbo Bee": 5,
         "Nova Fangly": 4,
         "Sawyer": 6,
         "LaCat: Wassup": 10,
@@ -1139,7 +1139,7 @@
         "Squishy Cheeks": 1
       },
       "last_daily": "2026-12-30",
-      "pity": 0,
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
