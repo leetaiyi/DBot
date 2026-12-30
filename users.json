@@ -1538,7 +1538,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 23,
+      "coins": 22,
       "inventory": {
         "Zelda": 3,
         "LaCat: Hypnosis": 2,
@@ -1572,7 +1572,7 @@
         "Noodle plays Pok\u00e9mon": 2,
         "Loki Loodelally": 2,
         "Guardian Sphinx": 1,
-        "Bigger litterbox pls": 1,
+        "Bigger litterbox pls": 2,
         "Metal Gear Rascal": 2,
         "Mal-letstation": 1,
         "Betty": 3,
@@ -1616,7 +1616,7 @@
         "Oreo": 1
       },
       "last_daily": "2026-12-30",
-      "pity": 0,
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
