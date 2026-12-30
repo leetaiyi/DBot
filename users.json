@@ -3146,17 +3146,19 @@
       "pity": 2,
       "blessed": false,
       "daily_quiz": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "type": "interval_audio",
         "question": "What interval is this?",
-        "answer": "minor sixth",
+        "answer": [
+          "minor second",
+          "half step"
+        ],
         "example": "major third, minor seventh, perfect fifth",
         "question_data": {
-          "start_midi": 73,
-          "semitones": 8
+          "start_midi": 76,
+          "semitones": 1
         },
-        "completed": true,
-        "result": "correct"
+        "completed": false
       },
       "quiz_stats": {
         "attempts": 70,
