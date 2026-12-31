@@ -1162,10 +1162,11 @@
           "start_midi": 77,
           "semitones": 9
         },
-        "completed": false
+        "completed": true,
+        "result": "incorrect"
       },
       "quiz_stats": {
-        "attempts": 144,
+        "attempts": 145,
         "correct": 84
       },
       "question_history": [
