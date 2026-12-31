@@ -1535,7 +1535,7 @@
       "blessed": false
     },
     "484481393632608276": {
-      "coins": 23,
+      "coins": 22,
       "inventory": {
         "Zelda": 3,
         "LaCat: Hypnosis": 2,
@@ -1558,7 +1558,7 @@
         "Sad Jamin": 1,
         "Maleficent": 2,
         "Mishka": 1,
-        "Rose": 1,
+        "Rose": 2,
         "Ivan": 3,
         "Sawyer": 2,
         "Kitchen Cat": 5,
@@ -1613,7 +1613,7 @@
         "Oreo": 1
       },
       "last_daily": "2026-12-31",
-      "pity": 2,
+      "pity": 3,
       "pulls": 0,
       "blessed": false,
       "daily_quiz": {
