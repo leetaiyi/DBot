@@ -2323,7 +2323,7 @@
       }
     },
     "543627458583199764": {
-      "coins": 30,
+      "coins": 31,
       "inventory": {
         "Maleficent": 4,
         "Capt Ben": 6,
@@ -2472,11 +2472,12 @@
           "quality": "diminished seventh",
           "inversion": 0
         },
-        "completed": false
+        "completed": true,
+        "result": "correct"
       },
       "quiz_stats": {
-        "attempts": 64,
-        "correct": 56
+        "attempts": 65,
+        "correct": 57
       },
       "question_history": [
         "transpose:sev24.jpg"
