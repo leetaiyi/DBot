@@ -2494,7 +2494,7 @@
         "Belly Flash": 1,
         "Gabbro": 3,
         "Tomyris": 2,
-        "Zelda": 6,
+        "Zelda": 7,
         "Rose": 3,
         "Willow Belly": 1,
         "Ivan": 1,
@@ -2583,8 +2583,8 @@
         "Bella & Erin": 1,
         "Moogle": 1
       },
-      "last_daily": "2027-01-01",
-      "pity": 0,
+      "last_daily": "2027-01-02",
+      "pity": 1,
       "pulls": 0,
       "blessed": false,
       "achievement_claims": {
